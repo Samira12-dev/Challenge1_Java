@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="99500e0e-739b-4540-80f0-289bab03f70f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/BankAccount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Circle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Rectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../JAVA class_objet_Challenges/src/Temperature.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Systeme de Gestion de Cours en Ligne/src/Certification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Systeme de Gestion de Cours en Ligne/src/Cours.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Systeme de Gestion de Cours en Ligne/src/Etudiant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Systeme de Gestion de Cours en Ligne/src/Inscription.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Systeme de Gestion de Cours en Ligne/src/Instructeur.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="35TNBP6NFcWiBg0Bu0xm9d9KCr4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "update-stock",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/enaa/IdeaProjects/Challenges encapsulation-relations/src/Main.java",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="99500e0e-739b-4540-80f0-289bab03f70f" name="Changes" comment="" />
+      <created>1763129968582</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763129968582</updated>
+      <workItem from="1763129969964" duration="412000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
